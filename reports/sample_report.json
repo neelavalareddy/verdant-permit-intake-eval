@@ -1,0 +1,594 @@
+{
+  "burden": {
+    "applications_with_false_flag_rate": 0.1217,
+    "applications_with_missed_issue_rate": 0.1083,
+    "false_flags": 75,
+    "false_flags_per_application": 0.125,
+    "flags_per_application": 0.6783,
+    "missed_issue_rate": 0.1762,
+    "missed_issues": 71,
+    "n_applications": 600,
+    "true_issues": 403
+  },
+  "by_ordinance_version": {
+    "delta_v2_minus_v1": {
+      "overall": {
+        "f1": -0.0286,
+        "precision": 0.0332,
+        "recall": -0.0927
+      },
+      "per_issue": {
+        "expired_survey": {
+          "f1": 0.0794,
+          "precision": 0.125,
+          "recall": 0.0344
+        },
+        "height_violation": {
+          "f1": -0.0156,
+          "precision": 0.0133,
+          "recall": -0.041
+        },
+        "inconsistent_address": {
+          "f1": 0.0325,
+          "precision": 0.1217,
+          "recall": -0.0975
+        },
+        "missing_doc": {
+          "f1": 0.0363,
+          "precision": 0.0334,
+          "recall": 0.0392
+        },
+        "parking_shortfall": {
+          "f1": 0.0,
+          "precision": -0.0121,
+          "recall": 0.0769
+        },
+        "setback_violation": {
+          "f1": -0.3077,
+          "precision": -0.1333,
+          "recall": -0.3444
+        }
+      }
+    },
+    "v1": {
+      "n_applications": 268,
+      "overall": {
+        "f1": 0.8357,
+        "fn": 21,
+        "fp": 38,
+        "macro_f1": 0.7994,
+        "precision": 0.7979,
+        "recall": 0.8772,
+        "tp": 150
+      },
+      "per_issue": {
+        "expired_survey": {
+          "f1": 0.8936,
+          "fn": 2,
+          "fp": 3,
+          "precision": 0.875,
+          "recall": 0.913,
+          "tp": 21
+        },
+        "height_violation": {
+          "f1": 0.9,
+          "fn": 7,
+          "fp": 5,
+          "precision": 0.9153,
+          "recall": 0.8852,
+          "tp": 54
+        },
+        "inconsistent_address": {
+          "f1": 0.7222,
+          "fn": 2,
+          "fp": 8,
+          "precision": 0.619,
+          "recall": 0.8667,
+          "tp": 13
+        },
+        "missing_doc": {
+          "f1": 0.9351,
+          "fn": 3,
+          "fp": 2,
+          "precision": 0.9474,
+          "recall": 0.9231,
+          "tp": 36
+        },
+        "parking_shortfall": {
+          "f1": 0.5455,
+          "fn": 1,
+          "fp": 19,
+          "precision": 0.3871,
+          "recall": 0.9231,
+          "tp": 12
+        },
+        "setback_violation": {
+          "f1": 0.8,
+          "fn": 6,
+          "fp": 1,
+          "precision": 0.9333,
+          "recall": 0.7,
+          "tp": 14
+        }
+      }
+    },
+    "v2": {
+      "n_applications": 332,
+      "overall": {
+        "f1": 0.8071,
+        "fn": 50,
+        "fp": 37,
+        "macro_f1": 0.7702,
+        "precision": 0.8311,
+        "recall": 0.7845,
+        "tp": 182
+      },
+      "per_issue": {
+        "expired_survey": {
+          "f1": 0.973,
+          "fn": 1,
+          "fp": 0,
+          "precision": 1.0,
+          "recall": 0.9474,
+          "tp": 18
+        },
+        "height_violation": {
+          "f1": 0.8844,
+          "fn": 12,
+          "fp": 5,
+          "precision": 0.9286,
+          "recall": 0.8442,
+          "tp": 65
+        },
+        "inconsistent_address": {
+          "f1": 0.7547,
+          "fn": 6,
+          "fp": 7,
+          "precision": 0.7407,
+          "recall": 0.7692,
+          "tp": 20
+        },
+        "missing_doc": {
+          "f1": 0.9714,
+          "fn": 2,
+          "fp": 1,
+          "precision": 0.9808,
+          "recall": 0.9623,
+          "tp": 51
+        },
+        "parking_shortfall": {
+          "f1": 0.5455,
+          "fn": 0,
+          "fp": 20,
+          "precision": 0.375,
+          "recall": 1.0,
+          "tp": 12
+        },
+        "setback_violation": {
+          "f1": 0.4923,
+          "fn": 29,
+          "fp": 4,
+          "precision": 0.8,
+          "recall": 0.3556,
+          "tp": 16
+        }
+      }
+    }
+  },
+  "by_permit_type": {
+    "adu": {
+      "f1": 0.7622,
+      "false_flags_per_application": 0.3667,
+      "fn": 34,
+      "fp": 44,
+      "macro_f1": 0.7614,
+      "missed_issue_rate": 0.2138,
+      "n_applications": 120,
+      "precision": 0.7396,
+      "recall": 0.7862,
+      "tp": 125
+    },
+    "deck": {
+      "f1": 0.8688,
+      "false_flags_per_application": 0.0833,
+      "fn": 19,
+      "fp": 10,
+      "macro_f1": 0.8717,
+      "missed_issue_rate": 0.1652,
+      "n_applications": 120,
+      "precision": 0.9057,
+      "recall": 0.8348,
+      "tp": 96
+    },
+    "fence": {
+      "f1": 0.8298,
+      "false_flags_per_application": 0.0833,
+      "fn": 6,
+      "fp": 10,
+      "macro_f1": 0.8187,
+      "missed_issue_rate": 0.1333,
+      "n_applications": 120,
+      "precision": 0.7959,
+      "recall": 0.8667,
+      "tp": 39
+    },
+    "sign": {
+      "f1": 0.8642,
+      "false_flags_per_application": 0.0417,
+      "fn": 6,
+      "fp": 5,
+      "macro_f1": 0.8288,
+      "missed_issue_rate": 0.1463,
+      "n_applications": 120,
+      "precision": 0.875,
+      "recall": 0.8537,
+      "tp": 35
+    },
+    "solar": {
+      "f1": 0.8605,
+      "false_flags_per_application": 0.05,
+      "fn": 6,
+      "fp": 6,
+      "macro_f1": 0.8326,
+      "missed_issue_rate": 0.1395,
+      "n_applications": 120,
+      "precision": 0.8605,
+      "recall": 0.8605,
+      "tp": 37
+    }
+  },
+  "calibration": {
+    "bins": [
+      {
+        "accuracy": 0.2857,
+        "count": 14,
+        "gap": -0.2529,
+        "hi": 0.6,
+        "lo": 0.5,
+        "mean_confidence": 0.5386
+      },
+      {
+        "accuracy": 0.2683,
+        "count": 41,
+        "gap": -0.3783,
+        "hi": 0.7,
+        "lo": 0.6,
+        "mean_confidence": 0.6466
+      },
+      {
+        "accuracy": 0.7745,
+        "count": 102,
+        "gap": 0.0264,
+        "hi": 0.8,
+        "lo": 0.7,
+        "mean_confidence": 0.7481
+      },
+      {
+        "accuracy": 0.8974,
+        "count": 117,
+        "gap": 0.0421,
+        "hi": 0.9,
+        "lo": 0.8,
+        "mean_confidence": 0.8553
+      },
+      {
+        "accuracy": 1.0,
+        "count": 133,
+        "gap": 0.0623,
+        "hi": 1.0,
+        "lo": 0.9,
+        "mean_confidence": 0.9377
+      }
+    ],
+    "brier": 0.1159,
+    "ece": 0.0859,
+    "n_bins": 10,
+    "n_predictions": 407
+  },
+  "dataset_sha256": "86022e00bb82cd02fab0d7d46e42d04631d096b55fd886081fb50791d2757f17",
+  "failure_examples": {
+    "top_confident_false_flags": [
+      {
+        "confidence": 0.89,
+        "evidence": {
+          "parking_spaces": 1
+        },
+        "id": "SYN-0042",
+        "issue": "parking_shortfall",
+        "ordinance_version": "v1",
+        "permit_type": "adu"
+      },
+      {
+        "confidence": 0.88,
+        "evidence": {
+          "parking_spaces": 1
+        },
+        "id": "SYN-0277",
+        "issue": "parking_shortfall",
+        "ordinance_version": "v2",
+        "permit_type": "adu"
+      },
+      {
+        "confidence": 0.88,
+        "evidence": {
+          "parking_spaces": 1
+        },
+        "id": "SYN-0282",
+        "issue": "parking_shortfall",
+        "ordinance_version": "v1",
+        "permit_type": "adu"
+      },
+      {
+        "confidence": 0.88,
+        "evidence": {
+          "parking_spaces": 1
+        },
+        "id": "SYN-0447",
+        "issue": "parking_shortfall",
+        "ordinance_version": "v1",
+        "permit_type": "adu"
+      },
+      {
+        "confidence": 0.87,
+        "evidence": {
+          "parking_spaces": 2
+        },
+        "id": "SYN-0247",
+        "issue": "parking_shortfall",
+        "ordinance_version": "v2",
+        "permit_type": "adu"
+      }
+    ],
+    "top_missed_issues": [
+      {
+        "evidence": {
+          "min_setback_ft": 7.0,
+          "setback_ft": 6.0
+        },
+        "id": "SYN-0047",
+        "issue": "setback_violation",
+        "ordinance_version": "v2",
+        "permit_type": "adu"
+      },
+      {
+        "evidence": {
+          "min_setback_ft": 7.0,
+          "setback_ft": 4.9
+        },
+        "id": "SYN-0061",
+        "issue": "setback_violation",
+        "ordinance_version": "v2",
+        "permit_type": "deck"
+      },
+      {
+        "evidence": {
+          "min_setback_ft": 7.0,
+          "setback_ft": 4.4
+        },
+        "id": "SYN-0086",
+        "issue": "setback_violation",
+        "ordinance_version": "v2",
+        "permit_type": "deck"
+      },
+      {
+        "evidence": {
+          "min_setback_ft": 5.0,
+          "setback_ft": 4.7
+        },
+        "id": "SYN-0091",
+        "issue": "setback_violation",
+        "ordinance_version": "v1",
+        "permit_type": "deck"
+      },
+      {
+        "evidence": {
+          "min_setback_ft": 5.0,
+          "setback_ft": 4.8
+        },
+        "id": "SYN-0111",
+        "issue": "setback_violation",
+        "ordinance_version": "v1",
+        "permit_type": "deck"
+      }
+    ]
+  },
+  "n_applications": 600,
+  "ordinance_rules": {
+    "v1": {
+      "adu_min_parking": 1,
+      "min_setback_ft": 5.0,
+      "survey_max_age_days": 365
+    },
+    "v2": {
+      "adu_min_parking": 1,
+      "min_setback_ft": 7.0,
+      "survey_max_age_days": 365
+    }
+  },
+  "overall": {
+    "f1": 0.8198,
+    "fn": 71,
+    "fp": 75,
+    "macro_f1": 0.7772,
+    "precision": 0.8157,
+    "recall": 0.8238,
+    "tp": 332
+  },
+  "per_issue": {
+    "expired_survey": {
+      "f1": 0.9286,
+      "fn": 3,
+      "fp": 3,
+      "precision": 0.9286,
+      "recall": 0.9286,
+      "tp": 39
+    },
+    "height_violation": {
+      "f1": 0.8914,
+      "fn": 19,
+      "fp": 10,
+      "precision": 0.9225,
+      "recall": 0.8623,
+      "tp": 119
+    },
+    "inconsistent_address": {
+      "f1": 0.7416,
+      "fn": 8,
+      "fp": 15,
+      "precision": 0.6875,
+      "recall": 0.8049,
+      "tp": 33
+    },
+    "missing_doc": {
+      "f1": 0.956,
+      "fn": 5,
+      "fp": 3,
+      "precision": 0.9667,
+      "recall": 0.9457,
+      "tp": 87
+    },
+    "parking_shortfall": {
+      "f1": 0.5455,
+      "fn": 1,
+      "fp": 39,
+      "precision": 0.381,
+      "recall": 0.96,
+      "tp": 24
+    },
+    "setback_violation": {
+      "f1": 0.6,
+      "fn": 35,
+      "fp": 5,
+      "precision": 0.8571,
+      "recall": 0.4615,
+      "tp": 30
+    }
+  },
+  "recommendations": [
+    "Under-flagging on setback_violation: recall 0.462 (35 missed). Add near-threshold test cases and check which rule version the checker applies.",
+    "Over-flagging on parking_shortfall: precision 0.381 with 39 false flags. Tighten the rule or route these flags to staff review before they reach applicants.",
+    "Over-flagging on inconsistent_address: precision 0.688 with 15 false flags. Tighten the rule or route these flags to staff review before they reach applicants.",
+    "Ordinance drift on setback_violation: recall 0.700 under v1 vs 0.356 under v2 (delta -0.344). Pin rule thresholds to each application's ordinance version and keep a regression set per ordinance release.",
+    "Confidence is miscalibrated: ECE 0.086; worst bin [0.6, 0.7) has mean confidence 0.647 vs accuracy 0.268 over 41 flags. Recalibrate (e.g. per-issue isotonic/histogram binning) before using confidence for routing.",
+    "Review-queue threshold 0.90 keeps the auto-surfaced false-flag rate at 0.000 (target <= 0.020) with 32.7% of flags auto-surfaced and 45.67 human reviews per 100 applications.",
+    "Staff/applicant burden baseline: 0.125 false flags per application; 17.6% of true issues missed. Track both per release."
+  ],
+  "review_queue": {
+    "policy": "flags with confidence >= threshold reach the applicant unreviewed; lower-confidence flags go to a human who discards false flags. Missed issues are not recovered by routing.",
+    "recommended": {
+      "auto_flags": 133,
+      "coverage": 0.3268,
+      "human_review_flags": 274,
+      "human_reviews_per_100_apps": 45.67,
+      "residual_false_flag_rate": 0.0,
+      "residual_false_flags": 0,
+      "residual_false_flags_per_100_apps": 0.0,
+      "threshold": 0.9
+    },
+    "rows": [
+      {
+        "auto_flags": 407,
+        "coverage": 1.0,
+        "human_review_flags": 0,
+        "human_reviews_per_100_apps": 0.0,
+        "residual_false_flag_rate": 0.1843,
+        "residual_false_flags": 75,
+        "residual_false_flags_per_100_apps": 12.5,
+        "threshold": 0.5
+      },
+      {
+        "auto_flags": 398,
+        "coverage": 0.9779,
+        "human_review_flags": 9,
+        "human_reviews_per_100_apps": 1.5,
+        "residual_false_flag_rate": 0.1759,
+        "residual_false_flags": 70,
+        "residual_false_flags_per_100_apps": 11.67,
+        "threshold": 0.55
+      },
+      {
+        "auto_flags": 393,
+        "coverage": 0.9656,
+        "human_review_flags": 14,
+        "human_reviews_per_100_apps": 2.33,
+        "residual_false_flag_rate": 0.1654,
+        "residual_false_flags": 65,
+        "residual_false_flags_per_100_apps": 10.83,
+        "threshold": 0.6
+      },
+      {
+        "auto_flags": 375,
+        "coverage": 0.9214,
+        "human_review_flags": 32,
+        "human_reviews_per_100_apps": 5.33,
+        "residual_false_flag_rate": 0.1413,
+        "residual_false_flags": 53,
+        "residual_false_flags_per_100_apps": 8.83,
+        "threshold": 0.65
+      },
+      {
+        "auto_flags": 352,
+        "coverage": 0.8649,
+        "human_review_flags": 55,
+        "human_reviews_per_100_apps": 9.17,
+        "residual_false_flag_rate": 0.0994,
+        "residual_false_flags": 35,
+        "residual_false_flags_per_100_apps": 5.83,
+        "threshold": 0.7
+      },
+      {
+        "auto_flags": 304,
+        "coverage": 0.7469,
+        "human_review_flags": 103,
+        "human_reviews_per_100_apps": 17.17,
+        "residual_false_flag_rate": 0.0757,
+        "residual_false_flags": 23,
+        "residual_false_flags_per_100_apps": 3.83,
+        "threshold": 0.75
+      },
+      {
+        "auto_flags": 250,
+        "coverage": 0.6143,
+        "human_review_flags": 157,
+        "human_reviews_per_100_apps": 26.17,
+        "residual_false_flag_rate": 0.048,
+        "residual_false_flags": 12,
+        "residual_false_flags_per_100_apps": 2.0,
+        "threshold": 0.8
+      },
+      {
+        "auto_flags": 211,
+        "coverage": 0.5184,
+        "human_review_flags": 196,
+        "human_reviews_per_100_apps": 32.67,
+        "residual_false_flag_rate": 0.0427,
+        "residual_false_flags": 9,
+        "residual_false_flags_per_100_apps": 1.5,
+        "threshold": 0.85
+      },
+      {
+        "auto_flags": 133,
+        "coverage": 0.3268,
+        "human_review_flags": 274,
+        "human_reviews_per_100_apps": 45.67,
+        "residual_false_flag_rate": 0.0,
+        "residual_false_flags": 0,
+        "residual_false_flags_per_100_apps": 0.0,
+        "threshold": 0.9
+      },
+      {
+        "auto_flags": 55,
+        "coverage": 0.1351,
+        "human_review_flags": 352,
+        "human_reviews_per_100_apps": 58.67,
+        "residual_false_flag_rate": 0.0,
+        "residual_false_flags": 0,
+        "residual_false_flags_per_100_apps": 0.0,
+        "threshold": 0.95
+      }
+    ],
+    "target_max_false_flag_rate": 0.02
+  },
+  "seed": 42,
+  "synthetic_notice": "SYNTHETIC DATA: fictional permit applications and a simulated intake flagger generated for evaluation only. Not real Verdant, municipal or applicant data; not a model of any real jurisdiction's code."
+}
